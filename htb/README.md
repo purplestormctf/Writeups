@@ -99,7 +99,7 @@
 | <img src="icons/s11/131f520bad7d91e8bb5d3c11654467dd.png" height="25px" width="25px"> | Enigma |
 | <img src="icons/s11/bd5ffc0669be97a5d61c3117efb657c6.png" height="25px" width="25px"> | [MakeSense](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/MakeSense/MakeSense.md) |
 | <img src="icons/s11/a0f93198adfbe423b71b994ad3a5753f.png" height="25px" width="25px"> | Paperwork |
-| <img src="icons/s11/0be1d03984897472ecb4a8cad388e98d.png" height="25px" width="25px"> | Bedside |
+| <img src="icons/s11/0be1d03984897472ecb4a8cad388e98d.png" height="25px" width="25px"> | [Bedside](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Bedside/Bedside.md) |
 | <img src="icons/s11/1f43b7aaa1f90d18e27e4955c2abf4af.png" height="25px" width="25px"> | DarkZeroReturns |
 | <img src="icons/s11/4d34735f0b19825ca4e246bf7fe62027.png" height="25px" width="25px"> | Cohort |
 | <img src="icons/s11/8d60a77765ceb65096608b75e4993b92.png" height="25px" width="25px"> | DanglingTree |
@@ -396,7 +396,21 @@
 | <img src="icons/non/26260a4f7f1e95d188a99210fb2ae693.png" height="25px" width="25px"> | [SmartHire](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/SmartHire/SmartHire.md) |
 | <img src="icons/non/a261b49a-7ddc-4eac-a75a-8fd26a7ff740-1785405255.png" height="25px" width="25px"> | Scaffold |
 | <img src="icons/non/a261b8b2-9dd5-4958-aaac-ca53661ab002-1785405942.png" height="25px" width="25px"> | Management |
-| <img src="icons/non/" height="25px" width="25px"> | n/a |
+| <img src="icons/non/a35bf52b-5a7e-4934-8115-fff7a5e3de5d-1796228981.png" height="25px" width="25px"> | Spindle |
+
+</td>
+<td>
+
+| | | 
+| --- | --- |
+| <img src="icons/non/a35bf5a4-7825-4d1a-8653-2891635fdce4-1796256511.png" height="25px" width="25px"> | Darkness |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/" height="25px" width="25px"> | tba |
 
 </td>
 </tr>
