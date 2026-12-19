@@ -96,7 +96,7 @@
 | <img src="icons/s11/5f828febf436aa997dff714a184614fe.png" height="25px" width="25px"> | [Connected](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Connected/Connected.md) |
 | <img src="icons/s11/d90d9ba3228fb458485c03a1b4c2f6e5.png" height="25px" width="25px"> | [Checkpoint](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Checkpoint/Checkpoint.md) |
 | <img src="icons/s11/01d07f853ff5e6e4a23bf2e649de81e8.png" height="25px" width="25px"> | [Nimbus](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Nimbus/Nimbus.md) |
-| <img src="icons/s11/131f520bad7d91e8bb5d3c11654467dd.png" height="25px" width="25px"> | Enigma |
+| <img src="icons/s11/131f520bad7d91e8bb5d3c11654467dd.png" height="25px" width="25px"> | [Enigma](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Enigma/Enigma.md) |
 | <img src="icons/s11/bd5ffc0669be97a5d61c3117efb657c6.png" height="25px" width="25px"> | [MakeSense](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/MakeSense/MakeSense.md) |
 | <img src="icons/s11/a0f93198adfbe423b71b994ad3a5753f.png" height="25px" width="25px"> | Paperwork |
 | <img src="icons/s11/0be1d03984897472ecb4a8cad388e98d.png" height="25px" width="25px"> | [Bedside](https://github.com/purplestormctf/Writeups/blob/main/htb/machines/Bedside/Bedside.md) |
@@ -404,7 +404,7 @@
 | | | 
 | --- | --- |
 | <img src="icons/non/a35bf5a4-7825-4d1a-8653-2891635fdce4-1796256511.png" height="25px" width="25px"> | Darkness |
-| <img src="icons/non/" height="25px" width="25px"> | tba |
+| <img src="icons/non/a379f43a-a52e-4b48-a107-a735fcc570f6-1797455705.png" height="25px" width="25px"> | FailStation |
 | <img src="icons/non/" height="25px" width="25px"> | tba |
 | <img src="icons/non/" height="25px" width="25px"> | tba |
 | <img src="icons/non/" height="25px" width="25px"> | tba |
